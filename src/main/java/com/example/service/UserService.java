@@ -1,7 +1,10 @@
 package com.example.service;
 
-import com.example.dto.UserResponse;
+import org.springframework.data.jpa.repository.JpaRepository;
 
-public interface UserService {
+import com.example.dto.UserResponse;
+import com.example.entity.User;
+
+public interface UserService extends JpaRepository<User, Long> {
     UserResponse getUserById(long id);
 }

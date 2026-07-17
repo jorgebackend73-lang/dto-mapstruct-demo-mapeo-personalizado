@@ -4,4 +4,5 @@ import com.example.entity.Contact;
 
 public interface ContactService {
     Contact getContactById(long id);
+    Set<Contact> 
 }

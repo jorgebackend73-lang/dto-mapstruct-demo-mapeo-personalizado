@@ -41,6 +41,7 @@ public class Contact implements Serializable {
     @Column(name = "email_id")
     private String email;
 
+    // Lado inverso o NO propietario con su mappedBy correspondiente.
     @ManyToMany(fetch = FetchType.LAZY, cascade = { CascadeType.PERSIST, CascadeType.MERGE }, mappedBy = "contacts")
     @JsonIgnore
     private final Set<User> users = new HashSet<>();
